@@ -7,4 +7,4 @@
 Spring Boot + Mybatis + Druid + Maven + JPA 以及 Spring Boot Security
 ![source](https://cdn.jsdelivr.net/gh/comdotwww/literatureinfo@latest/source.png)
 
-> 我主要负责后端接口（ API ）以及登录验证的实现
+## 我主要负责后端接口（ API ）以及登录验证的实现
